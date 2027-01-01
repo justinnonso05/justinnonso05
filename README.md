@@ -2,7 +2,7 @@
 
 Backend-focused fullstack engineer. I build production systems people actually use — payments, voting, dues collection, and local-first tools.
 
-Computer Science undergraduate at the University of Ibadan (expected 2027). My background is systems and infrastructure, and I'm moving toward ML inference under constraints: embedded systems, Edge AI / TinyML, and hardware-aware software.
+Computer Science undergraduate at the University of Ibadan. My background is systems and infrastructure, and I'm moving toward ML inference under constraints: embedded systems, Edge AI / TinyML, and hardware-aware software.
 
 ## Selected work
 - **[HotShare](https://github.com/justinnonso05/hotshare)** — zero-cloud, peer-to-peer file transfer and clipboard sync between Windows and Android over local Wi-Fi/hotspot. Flutter, QR/PIN pairing, resumable transfers with SHA-256 checks. [hotshare.justinch.dev](https://hotshare.justinch.dev)
